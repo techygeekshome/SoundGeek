@@ -10,7 +10,7 @@
 [![Version](https://img.shields.io/github/v/release/techygeekshome/SoundGeek?label=version&color=4c9bff)](https://github.com/techygeekshome/SoundGeek/releases)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078d4)](#download)
 [![License](https://img.shields.io/badge/License-GPL--3.0-blue)](LICENSE)
-[![Made by TechyGeeksHome](https://img.shields.io/badge/made%20by-TechyGeeksHome-b191f2)](https://techygeekshome.info)
+[![Made by TechyGeeksHome](https://img.shields.io/badge/made%20by-TechyGeeksHome-b191f2)](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=soundgeek)
 [![Support on Ko-fi](https://img.shields.io/badge/support-Ko--fi-ff5e5b)](https://ko-fi.com/techygeekshome)
 
 [Download](#download) · [What it does](#what-it-does) · [Three ways to clean](#three-ways-to-clean) · [The model](#the-model) · [Requirements](#requirements)
@@ -31,14 +31,14 @@ Drop in a recording and SoundGeek writes a cleaned copy beside it: background no
 hum gone, levels evened out. It runs entirely on this machine, so an interview or a meeting never
 leaves the computer it is on. No account, no upload, no per-minute limit, no watermark.
 
-Part of the [TechyGeeksHome](https://techygeekshome.info/geek-tools/) range.
+Part of the [TechyGeeksHome](https://techygeekshome.info/geek-tools/?utm_source=github&utm_medium=referral&utm_campaign=soundgeek) range.
 
 ---
 
 ## Download
 
 **[Download the latest release](https://github.com/techygeekshome/SoundGeek/releases/latest)**, or read about it on the
-**[SoundGeek product page](https://techygeekshome.info/soundgeek/)**.
+**[SoundGeek product page](https://techygeekshome.info/soundgeek/?utm_source=github&utm_medium=referral&utm_campaign=soundgeek)**.
 
 Windows 10 or 11, 64-bit. Nothing else to install.
 
