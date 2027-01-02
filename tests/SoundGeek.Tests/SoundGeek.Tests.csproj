@@ -7,4 +7,9 @@
   <ItemGroup>
     <ProjectReference Include="../../src/SoundGeek.Core/SoundGeek.Core.csproj" />
   </ItemGroup>
+  <!-- The shared files with no Avalonia in them, so the tests stay free of it too. -->
+  <ItemGroup>
+    <Compile Include="..\..\src\TechyGeeksHome.Common\SiteLinks.cs" Link="SiteLinks.cs" />
+    <Compile Include="..\..\src\TechyGeeksHome.Common\WhatsNew.cs" Link="WhatsNew.cs" />
+  </ItemGroup>
 </Project>

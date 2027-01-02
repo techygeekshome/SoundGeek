@@ -13,6 +13,7 @@ public partial class MainWindow : Window
     public MainWindow()
     {
         InitializeComponent();
+        Extras.Attach(this, AppFacts.Info.Name, AppFacts.Info.ProductUrl, AppFacts.Info.Guides);
 
         AddHandler(DragDrop.DragOverEvent, OnDragOver);
         AddHandler(DragDrop.DropEvent, OnDrop);
