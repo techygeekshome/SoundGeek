@@ -22,6 +22,14 @@ internal static class AppFacts
         ProductUrl = "https://techygeekshome.info/soundgeek/",
         IconUri = "avares://SoundGeek/Assets/soundgeek.png",
         LicenceLine = "Free to use, including at work. GPL-3.0. No paid tier, ever.",
+        Guides = new[]
+        {
+            new Guide("Better sound and picture on video calls", "https://techygeekshome.info/webcam-microphone-video-call-quality/"),
+            new Guide("Turn a recording into text", "https://techygeekshome.info/transcribegeek-free-offline-transcription-windows/"),
+            new Guide("Boost the volume in your browser", "https://techygeekshome.info/volumegeek-free-volume-booster/"),
+            new Guide("Fix quiet calls on an iPhone", "https://techygeekshome.info/iphone-calls-quiet-using-earpiece/"),
+            new Guide("Camera not working on video calls", "https://techygeekshome.info/camera-not-working-windows-11-access/")
+        },
         Credits = new[]
         {
             new Credit("sherpa-onnx", "Apache-2.0", "https://github.com/k2-fsa/sherpa-onnx"),

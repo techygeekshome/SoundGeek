@@ -1,6 +1,9 @@
 using SoundGeek.Core.Models;
 using SoundGeek.Core.Services;
 
+foreach (var (name, ok) in SharedChecks.All())
+    if (!ok) throw new Exception("Shared check failed: " + name);
+
 // A plain console harness rather than a test framework, matching the other apps in the range:
 // it runs in CI, exits non-zero on failure, and adds no dependency.
 int failed = 0;

@@ -137,6 +137,13 @@ install first. ffmpeg is optional and only needed for formats other than WAV.
 
 ---
 
+## Guides and links to our website
+
+The **Guides** button lists five of our articles, and **See what's new** shows once after an update.
+The list is built in, and a page only opens in your browser when you click it. If you click a link to
+our website, the link says which app it came from, so we can count visits. It says nothing about you,
+and the app itself sends nothing.
+
 ## Building
 
 ```

@@ -45,6 +45,8 @@
         </StackPanel>
 
         <StackPanel Grid.Row="2" Spacing="7">
+          <Button x:Name="WhatsNewButton" Classes="ghost" Content="See what's new" IsVisible="False" />
+          <Button x:Name="GuidesButton" Classes="ghost" Content="Guides" />
           <Button Classes="ghost" Content="Check for updates" Click="OnCheckUpdates" />
           <Button Classes="ghost" Content="About" Click="OnAbout" />
           <TextBlock Text="{Binding VersionText, StringFormat='v{0}'}"
