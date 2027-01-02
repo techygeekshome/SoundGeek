@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2011/08/nuspec.xsd">
   <metadata>
     <id>soundgeek</id>
-    <version>1.0.0</version>
+    <version>1.1.0</version>
     <title>SoundGeek</title>
     <authors>TechyGeeksHome</authors>
     <owners>techygeekshome</owners>
@@ -21,7 +21,7 @@ original. Nothing is uploaded, so an interview or a meeting never leaves the com
 
 Open source under GPL-3.0. The .NET 8 runtime is bundled, so there is nothing to install first.</description>
     <summary>Free offline audio cleanup for Windows, noise, hum and levels, on your own machine</summary>
-    <releaseNotes>https://github.com/techygeekshome/SoundGeek/releases/tag/v1.0.0</releaseNotes>
+    <releaseNotes>https://github.com/techygeekshome/SoundGeek/releases/tag/v1.1.0</releaseNotes>
     <copyright>Copyright (c) 2026 TechyGeeksHome</copyright>
     <tags>soundgeek audio noise-reduction denoise hum loudness lufs offline windows foss</tags>
     <projectSourceUrl>https://github.com/techygeekshome/SoundGeek</projectSourceUrl>
